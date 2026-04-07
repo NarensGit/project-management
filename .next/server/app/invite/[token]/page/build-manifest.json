@@ -1,0 +1,16 @@
+{
+  "devFiles": [],
+  "ampDevFiles": [],
+  "polyfillFiles": [
+    "static/chunks/03~yq9q893hmn.js"
+  ],
+  "lowPriorityFiles": [],
+  "rootMainFiles": [
+    "static/chunks/15t7lxd2jrlzm.js",
+    "static/chunks/0uyl0vk~qvc9v.js",
+    "static/chunks/00aecx3go8aq~.js",
+    "static/chunks/turbopack-13zw03~yk92pj.js"
+  ],
+  "pages": {},
+  "ampFirstPages": []
+}
